@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 200 18% 28%;
+    --card: 0 0% 100%;
+    --card-foreground: 200 18% 28%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 18% 28%;
+    --primary: 197 17% 57%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 120 11% 60%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 197 30% 93%;
+    --muted-foreground: 200 14% 55%;
+    --accent: 197 30% 93%;
+    --accent-foreground: 200 18% 28%;
+    --destructive: 0 60% 65%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 197 20% 88%;
+    --input: 197 20% 88%;
+    --ring: 197 17% 57%;
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    background-color: #faf8f4;
+    @apply text-foreground;
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  input, textarea, select { font-size: 16px !important; }
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c8dde3; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #7b9ea8; }
